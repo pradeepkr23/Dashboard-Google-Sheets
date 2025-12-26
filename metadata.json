@@ -1,0 +1,7 @@
+{
+  "name": "PKR Restaurant Kitchen Dashboard",
+  "description": "A high-performance, real-time kitchen display system and analytics dashboard for PKR Restaurant order management, featuring automated wait-time tracking and AI-driven kitchen insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
